@@ -1,6 +1,6 @@
-# JUST-THE-LIFE
 
-<!DOCTYPE html>
+
+# JUST-THE-LIFE
 <html lang="fr">
 <head>
 <meta charset="UTF-8">
